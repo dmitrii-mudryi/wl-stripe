@@ -175,3 +175,6 @@ You can customize logging behavior by modifying the file `application.properties
 ### Contact Support
 
 If you encounter issues not covered in this README, refer to the Stripe Documentation or reach out to the development team for assistance.
+
+<img width="1344" height="752" alt="hf_20260909_172420_c7f2d88a-3fb5-4ffc-a6cc-a8e8051fe9fc" src="https://github.com/user-attachments/assets/85ecb97f-70b2-49cc-9d33-0495280ff9f4" />
+
